@@ -1,0 +1,6 @@
+{
+  "name": "深圳凯博迪科技有限公司",
+  "description": "深圳凯博迪科技有限公司写实高级官方网站。专注电子元器件供应、数码通讯产品配套与国内/外进出口业务，主打靠谱、稳定、专业、高性价比的一站式供应链配套服务。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
