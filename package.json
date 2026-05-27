@@ -1,6 +1,6 @@
 {
   "name": "react-example",
-  "homepage": "https://<你的用户名>.github.io/<你的仓库名>",`n  "private": true,
+  "homepage": "https://WakeupZhou.github.io/KaiBoDi",`n  "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
